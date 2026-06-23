@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script type="text/javascript">
+		// URL: 01redir.html?next=http://malicioso.com
+		let next = new URLSearchParams(window.location.search).get('next');
+		window.location.href = next;
+	</script>
+
+</body>
+</html>

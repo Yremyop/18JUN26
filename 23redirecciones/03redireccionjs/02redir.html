@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script type="text/javascript">
+		const destino = new URLSearchParams(window.location.search).get('next');
+		const permitidos = ['home.html', 'perfil.html'];
+
+		if (permitidos.includes(destino)) {
+		  window.location.href = destino;
+		} else {
+		  window.location.href = 'home.html';
+		}
+	</script>
+
+</body>
+</html>
